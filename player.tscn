@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://yfkuu2lbapjh"]
+
+[ext_resource type="Script" uid="uid://d2ue21qf0eji3" path="res://player.gd" id="1_4flbx"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sh265"]
+load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4flbx"]
+
+[node name="Player" type="CharacterBody2D" unique_id=1762555491]
+script = ExtResource("1_4flbx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=624588162]
+position = Vector2(2, -1)
+texture = SubResource("CompressedTexture2D_sh265")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=840533065]
+shape = SubResource("RectangleShape2D_4flbx")
